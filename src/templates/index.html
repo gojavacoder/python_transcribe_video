@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VideoComment AI — Transcript &amp; Comment Generator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
+</head>
+<body>
+
+<!-- ─── NAVBAR ─────────────────────────────────────────────────────────── -->
+<nav class="navbar">
+    <div class="navbar-brand">
+        <i class="fas fa-clapperboard brand-icon"></i>
+        <span class="brand-text">Video<span class="accent">Comment</span> AI</span>
+    </div>
+    <div class="navbar-actions">
+        <button class="btn btn-ghost" id="btnTheme" title="Toggle theme">
+            <i class="fas fa-moon"></i>
+        </button>
+    </div>
+</nav>
+
+<!-- ─── MAIN CONTENT ──────────────────────────────────────────────────── -->
+<main class="container">
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-glow"></div>
+        <h1 class="hero-title">Transcribe &amp; Generate <span class="gradient-text">Context-Aware</span> Comments</h1>
+        <p class="hero-subtitle">Select a video → transcribe with Whisper → generate LLM-powered comments in 4 tones — all locally.</p>
+    </section>
+
+    <!-- ═══ TAB BAR ═══ -->
+    <div class="tab-bar">
+        <button class="tab active" data-tab="pipeline"><i class="fas fa-rocket"></i> Pipeline</button>
+        <button class="tab" data-tab="results"><i class="fas fa-folder-open"></i> Results</button>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         TAB 1: PIPELINE
+    ════════════════════════════════════════════════════════════════════ -->
+    <div class="tab-content active" id="tab-pipeline">
+        <div class="grid-layout">
+
+            <!-- LEFT: Video Selection + Controls -->
+            <section class="card">
+                <div class="card-header">
+                    <div class="card-icon"><i class="fas fa-film"></i></div>
+                    <div>
+                        <h2 class="card-title">Video Source</h2>
+                        <p class="card-desc">Select a video from input/ or upload one</p>
+                    </div>
+                </div>
+
+                <!-- Video picker -->
+                <div class="form-group">
+                    <label class="label">Videos in <code>input/</code></label>
+                    <div id="videoList" class="video-list">
+                        <div class="placeholder-state small"><p>Loading…</p></div>
+                    </div>
+                </div>
+
+                <!-- Upload -->
+                <div class="form-group">
+                    <label class="label">Or upload a video</label>
+                    <label class="upload-zone" id="uploadZone">
+                        <input type="file" id="fileInput" accept="video/*" hidden />
+                        <i class="fas fa-cloud-arrow-up"></i>
+                        <span>Drop a file or click to browse</span>
+                    </label>
+                </div>
+
+                <!-- Tone Selection -->
+                <div class="form-group">
+                    <label class="label">Comment Tones</label>
+                    <div class="tone-grid">
+                        <label class="tone-chip selected" data-tone="supportive">
+                            <input type="checkbox" checked /><i class="fas fa-heart"></i><span>Supportive</span>
+                        </label>
+                        <label class="tone-chip selected" data-tone="critical">
+                            <input type="checkbox" checked /><i class="fas fa-gavel"></i><span>Critical</span>
+                        </label>
+                        <label class="tone-chip selected" data-tone="analytical">
+                            <input type="checkbox" checked /><i class="fas fa-microscope"></i><span>Analytical</span>
+                        </label>
+                        <label class="tone-chip selected" data-tone="promotional">
+                            <input type="checkbox" checked /><i class="fas fa-bullhorn"></i><span>Promotional</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- RUN button -->
+                <div class="card-actions">
+                    <button class="btn btn-primary btn-lg btn-full" id="btnRunPipeline" disabled>
+                        <i class="fas fa-play"></i>
+                        Run Full Pipeline
+                    </button>
+                </div>
+            </section>
+
+            <!-- RIGHT: Progress / Status -->
+            <section class="card">
+                <div class="card-header">
+                    <div class="card-icon"><i class="fas fa-bars-progress"></i></div>
+                    <div>
+                        <h2 class="card-title">Pipeline Progress</h2>
+                        <p class="card-desc" id="pipelineStatusLabel">Idle — select a video to begin</p>
+                    </div>
+                </div>
+
+                <!-- Progress bar -->
+                <div class="progress-wrapper">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill" style="width:0%"></div>
+                    </div>
+                    <span class="progress-pct" id="progressPct">0%</span>
+                </div>
+
+                <!-- Pipeline steps -->
+                <div class="pipeline-steps">
+                    <div class="step" id="step-extracting">
+                        <div class="step-icon"><i class="fas fa-music"></i></div>
+                        <div class="step-info">
+                            <div class="step-title">Extract Audio</div>
+                            <div class="step-desc">FFmpeg → 16 kHz mono WAV</div>
+                        </div>
+                    </div>
+                    <div class="step" id="step-transcribing">
+                        <div class="step-icon"><i class="fas fa-microphone-lines"></i></div>
+                        <div class="step-info">
+                            <div class="step-title">Transcribe</div>
+                            <div class="step-desc">Whisper speech-to-text</div>
+                        </div>
+                    </div>
+                    <div class="step" id="step-building">
+                        <div class="step-icon"><i class="fas fa-file-lines"></i></div>
+                        <div class="step-info">
+                            <div class="step-title">Build Transcript</div>
+                            <div class="step-desc">Structured JSON + timestamps</div>
+                        </div>
+                    </div>
+                    <div class="step" id="step-commenting">
+                        <div class="step-icon"><i class="fas fa-robot"></i></div>
+                        <div class="step-info">
+                            <div class="step-title">Generate Comments</div>
+                            <div class="step-desc">Ollama LLM · 4 tones</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Log console -->
+                <div class="log-console" id="logConsole">
+                    <div class="log-line muted">Waiting for pipeline to start…</div>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         TAB 2: RESULTS
+    ════════════════════════════════════════════════════════════════════ -->
+    <div class="tab-content" id="tab-results">
+
+        <!-- Output selector -->
+        <div class="output-bar">
+            <label class="label" style="margin:0">Processed Videos</label>
+            <select class="input select-output" id="outputSelect">
+                <option value="">— Select a processed video —</option>
+            </select>
+            <button class="btn btn-secondary" id="btnRefreshOutputs"><i class="fas fa-arrows-rotate"></i></button>
+        </div>
+
+        <!-- Transcript + Comments side-by-side -->
+        <div class="grid-layout" id="resultsGrid" style="display:none">
+
+            <!-- LEFT: Transcript viewer -->
+            <section class="card card-scroll">
+                <div class="card-header">
+                    <div class="card-icon"><i class="fas fa-scroll"></i></div>
+                    <div>
+                        <h2 class="card-title">Transcript</h2>
+                        <p class="card-desc" id="transcriptMeta"></p>
+                    </div>
+                </div>
+                <div id="transcriptViewer" class="transcript-viewer"></div>
+            </section>
+
+            <!-- RIGHT: Comments viewer -->
+            <section class="card card-scroll">
+                <div class="card-header">
+                    <div class="card-icon"><i class="fas fa-comment-dots"></i></div>
+                    <div>
+                        <h2 class="card-title">Generated Comments</h2>
+                        <p class="card-desc">LLM-powered, context-aware</p>
+                    </div>
+                    <button class="btn btn-secondary btn-sm" id="btnRegenComments" style="margin-left:auto" title="Regenerate comments via Ollama">
+                        <i class="fas fa-arrows-rotate"></i> Regenerate
+                    </button>
+                </div>
+
+                <div id="commentsPlaceholder" class="placeholder-state">
+                    <div class="placeholder-icon"><i class="fas fa-robot"></i></div>
+                    <h3>No comments yet</h3>
+                    <p>Run the pipeline or click <strong>Regenerate</strong>.</p>
+                </div>
+
+                <div id="commentsLoading" class="loading-state hidden">
+                    <div class="spinner"></div>
+                    <p>Generating comments via Ollama…</p>
+                </div>
+
+                <div id="commentsResults" class="comments-results hidden"></div>
+            </section>
+
+        </div>
+
+        <!-- Empty state -->
+        <div id="resultsEmpty" class="placeholder-state">
+            <div class="placeholder-icon"><i class="fas fa-folder-open"></i></div>
+            <h3>No results yet</h3>
+            <p>Run the pipeline on a video first, or check if output files exist.</p>
+        </div>
+    </div>
+
+</main>
+
+<!-- ─── TOAST ─────────────────────────────────────────────────────────── -->
+<div id="toastContainer" class="toast-container"></div>
+
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

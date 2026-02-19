@@ -1,0 +1,355 @@
+TRANSCRIPT – videoplayback.mp4
+Language: en
+Duration: 00:06:59.899
+Segments: 115
+========================================================================
+
+[00:00:00.000 → 00:00:00.500]
+Chai.
+
+[00:00:11.500 → 00:00:13.200]
+Namaste.
+
+[00:00:13.200 → 00:00:17.000]
+Thank you.
+
+[00:00:17.000 → 00:00:19.500]
+Prime Minister Modi and distinguished leaders.
+
+[00:00:19.500 → 00:00:22.199]
+It's wonderful to be back in India.
+
+[00:00:22.199 → 00:00:25.699]
+Every time I visit, I'm struck by the pace of change,
+
+[00:00:25.699 → 00:00:27.699]
+and today is no different.
+
+[00:00:27.800 → 00:00:32.200]
+Back when I was a student, I often took the Coromandel Express train
+
+[00:00:32.200 → 00:00:35.100]
+from Chennai up to IAD Kharagpur.
+
+[00:00:35.100 → 00:00:39.600]
+To get there, we passed through Vishaka Patnam, Waisak.
+
+[00:00:39.600 → 00:00:43.000]
+I remember it being a quiet and modest coastal city,
+
+[00:00:43.000 → 00:00:45.000]
+brimming with potential.
+
+[00:00:45.000 → 00:00:50.100]
+Now in that same city, Google is establishing a full-stack AI hub,
+
+[00:00:50.100 → 00:00:54.100]
+part of our $15 billion infrastructure investment in India.
+
+[00:00:58.400 → 00:01:01.100]
+When finished, this Hubble House gigawatt scale
+
+[00:01:01.100 → 00:01:05.100]
+compute and a new international subsea cable gateway,
+
+[00:01:05.100 → 00:01:10.299]
+bringing jobs and cutting a J.I. to people and businesses across India.
+
+[00:01:10.299 → 00:01:14.900]
+Sitting on that train, I never imagined Waisak becoming a global AI hub.
+
+[00:01:14.900 → 00:01:17.500]
+Just as I couldn't have imagined that one day,
+
+[00:01:17.500 → 00:01:22.800]
+I'd be spending time with teams figuring out how to put data centers into space.
+
+[00:01:22.899 → 00:01:28.200]
+Or taking my parents for a fully autonomous car ride in San Francisco.
+
+[00:01:28.200 → 00:01:32.399]
+Seeing a Weimo ride through my 83-year-old dad's eyes,
+
+[00:01:32.399 → 00:01:35.200]
+I saw the progress in a whole new light.
+
+[00:01:35.200 → 00:01:37.700]
+Of course, he said he'd be more impressed
+
+[00:01:37.700 → 00:01:40.099]
+if it worked on India's busy roads,
+
+[00:01:40.099 → 00:01:42.900]
+still working on that one day.
+
+[00:01:42.900 → 00:01:47.400]
+The progress shows what's possible when humanity dreams big,
+
+[00:01:47.400 → 00:01:51.299]
+and no technology has me dreaming bigger than AI.
+
+[00:01:51.299 → 00:01:54.500]
+It is the biggest platform shift of our lifetimes.
+
+[00:01:54.500 → 00:01:58.599]
+We are on the cusp of hyper progress and new discoveries
+
+[00:01:58.599 → 00:02:03.500]
+that can help emerging economies leapfrog legacy gaps.
+
+[00:02:03.500 → 00:02:07.299]
+But that outcome is neither guaranteed nor automatic.
+
+[00:02:07.299 → 00:02:10.400]
+To build AI that is truly helpful for everyone,
+
+[00:02:10.400 → 00:02:14.300]
+we must pursue it boldly, approach it responsibly,
+
+[00:02:14.300 → 00:02:17.099]
+and work through this defining moment together.
+
+[00:02:17.099 → 00:02:18.300]
+Why bold?
+
+[00:02:18.300 → 00:02:24.500]
+Because AI can improve billions of lives and solve some of the hardest problems in science.
+
+[00:02:24.500 → 00:02:28.900]
+For 50 years, predicting protein structures was a grand challenge
+
+[00:02:28.900 → 00:02:32.600]
+and a blind spot that starred drug discovery.
+
+[00:02:32.600 → 00:02:35.600]
+Demis has asked us and his team at Google DeepMine,
+
+[00:02:35.600 → 00:02:37.600]
+asked an audacious question,
+
+[00:02:37.600 → 00:02:40.100]
+how could we use AI to solve this?
+
+[00:02:40.100 → 00:02:42.400]
+That question led to alpha-fold.
+
+[00:02:42.400 → 00:02:45.300]
+This breakthrough didn't just win a Nobel Prize,
+
+[00:02:45.300 → 00:02:50.800]
+it compressed decades of research into a database that is now open to the world.
+
+[00:02:50.800 → 00:02:55.000]
+Today, over 3 million researchers in more than 190 countries
+
+[00:02:55.000 → 00:02:58.000]
+are using it to develop malaria vaccines,
+
+[00:02:58.000 → 00:03:01.100]
+fight antibiotic resistance, and much more.
+
+[00:03:01.100 → 00:03:06.100]
+Applause
+
+[00:03:06.100 → 00:03:10.500]
+And we are asking similarly bold questions across the scientific stack
+
+[00:03:10.500 → 00:03:13.100]
+from cataloging DNA disease markers
+
+[00:03:13.099 → 00:03:18.299]
+to building AI agents that act as true partners in the scientific method.
+
+[00:03:18.299 → 00:03:21.599]
+We must be equally bold in tackling problems in regions
+
+[00:03:21.599 → 00:03:24.099]
+that have lacked access to technology.
+
+[00:03:24.099 → 00:03:27.299]
+Take El Salvador, where Google has partnered with the government
+
+[00:03:27.299 → 00:03:30.900]
+to bring affordable AI-powered diagnosis and treatment
+
+[00:03:30.900 → 00:03:34.099]
+to thousands who could never afford to see a doctor.
+
+[00:03:34.099 → 00:03:37.799]
+Or in India, where a work together is helping farmers
+
+[00:03:37.799 → 00:03:40.799]
+predict their livelihoods in the face of monsoons,
+
+[00:03:40.900 → 00:03:46.000]
+last summer for the first time, the Indian government sent AI-powered forecasts
+
+[00:03:46.000 → 00:03:51.000]
+to millions of farmers possible in part because of our neural GCA model.
+
+[00:03:51.000 → 00:03:54.500]
+Applause
+
+[00:03:54.500 → 00:03:57.900]
+I see language inclusion as another exciting ambition.
+
+[00:03:57.900 → 00:04:01.300]
+In Ghana, we are collaborating with universities and NGOs
+
+[00:04:01.300 → 00:04:04.500]
+to expand research and open source tools
+
+[00:04:04.500 → 00:04:07.800]
+across more than 20 African languages.
+
+[00:04:07.900 → 00:04:11.400]
+We need this bold thinking in more places to tackle more problems
+
+[00:04:11.400 → 00:04:16.400]
+across health, education, economic opportunity, and more.
+
+[00:04:16.400 → 00:04:18.400]
+Technology brings incredible benefits,
+
+[00:04:18.400 → 00:04:21.600]
+but we must ensure everyone has access to them.
+
+[00:04:21.600 → 00:04:25.199]
+We cannot allow the digital divide to become an AI divide.
+
+[00:04:25.199 → 00:04:29.400]
+That means investing in compute infrastructure and connectivity.
+
+[00:04:29.400 → 00:04:34.400]
+I mentioned our WIZAC investment and we have others in Thailand, Malaysia, and more.
+
+[00:04:34.399 → 00:04:38.199]
+We are also building a vast network of sub-C fiber optic cables,
+
+[00:04:38.199 → 00:04:42.099]
+including four new systems between the US and India,
+
+[00:04:42.099 → 00:04:46.599]
+as part of our America India Connect Initiative announced yesterday.
+
+[00:04:46.599 → 00:04:50.599]
+Responsibility also means navigating profound economic shifts.
+
+[00:04:50.599 → 00:04:55.299]
+AI will undeniably reshape the workforce, automating some roles,
+
+[00:04:55.299 → 00:04:59.399]
+evolving others, and creating entirely new careers.
+
+[00:04:59.399 → 00:05:03.599]
+20 years ago, the concept of a professional YouTube created didn't exist.
+
+[00:05:03.600 → 00:05:06.500]
+Today, there are millions around the world.
+
+[00:05:06.500 → 00:05:08.300]
+Training is crucial.
+
+[00:05:08.300 → 00:05:11.200]
+We have trained 100 million people in digital skills,
+
+[00:05:11.200 → 00:05:14.000]
+and our new Google AI professional certificate
+
+[00:05:14.000 → 00:05:18.800]
+will help people master AI in their jobs available globally.
+
+[00:05:18.800 → 00:05:21.700]
+Finally, trust is the bedrock of an option.
+
+[00:05:21.700 → 00:05:27.200]
+We have created tools like Sintai D used by journalists and citizen fact checkers globally
+
+[00:05:27.200 → 00:05:31.800]
+to help verify the authenticity of the content you read and see.
+
+[00:05:31.800 → 00:05:34.699]
+But no matter how bold we are or how responsible,
+
+[00:05:34.699 → 00:05:38.699]
+we won't realize AI's full benefits unless we work together.
+
+[00:05:38.699 → 00:05:42.300]
+Governments have a vital role that includes us regulators
+
+[00:05:42.300 → 00:05:46.100]
+setting important rules of the road and addressing key risks.
+
+[00:05:46.100 → 00:05:48.500]
+And importantly, also as innovators,
+
+[00:05:48.500 → 00:05:52.000]
+bringing AI to public services that improve lives
+
+[00:05:52.000 → 00:05:56.500]
+and accelerating adoption of these technologies for people and businesses.
+
+[00:05:56.500 → 00:05:58.800]
+There are glimmers of this from around the globe,
+
+[00:05:58.800 → 00:06:02.000]
+from the Ugandan government using AI and satellite imagery
+
+[00:06:02.000 → 00:06:05.400]
+to locate priority areas for electrification,
+
+[00:06:05.400 → 00:06:09.800]
+to getting portals fixed for residents more efficiently in Memphis, Tennessee
+
+[00:06:09.800 → 00:06:13.800]
+by using AI scans of road surfaces from buses.
+
+[00:06:13.800 → 00:06:16.800]
+Tech companies must also step up building products
+
+[00:06:16.800 → 00:06:19.900]
+that boost knowledge, creativity, and productivity
+
+[00:06:19.900 → 00:06:22.100]
+to help people achieve their dreams.
+
+[00:06:22.100 → 00:06:25.900]
+And we also need companies of all sizes thinking about this.
+
+[00:06:26.000 → 00:06:30.000]
+Harnessing AI to innovate and transform their businesses and sectors
+
+[00:06:30.000 → 00:06:32.699]
+and to scale up and empower workers.
+
+[00:06:32.699 → 00:06:35.799]
+We have the opportunity to improve lives
+
+[00:06:35.799 → 00:06:38.199]
+at a once in a generation scale.
+
+[00:06:38.199 → 00:06:41.199]
+I know we have the capability to do this
+
+[00:06:41.199 → 00:06:43.000]
+and looking at the leaders here today,
+
+[00:06:43.000 → 00:06:45.099]
+I believe we also have the will.
+
+[00:06:45.099 → 00:06:47.399]
+Now we must do the work together.
+
+[00:06:47.399 → 00:06:48.399]
+Thank you.
+
+[00:06:48.899 → 00:06:57.899]
+Thank you, Mr. Sunderpichai, for that woman insightful address.
+
+[00:06:57.899 → 00:06:59.899]
+Excellencies, ladies and gentlemen, it's a-
+
+========================================================================
+FULL TEXT
+========================================================================
+Chai. Namaste. Thank you. Prime Minister Modi and distinguished leaders. It's wonderful to be back in India. Every time I visit, I'm struck by the pace of change, and today is no different. Back when I was a student, I often took the Coromandel Express train from Chennai up to IAD Kharagpur. To get there, we passed through Vishaka Patnam, Waisak. I remember it being a quiet and modest coastal city, brimming with potential. Now in that same city, Google is establishing a full-stack AI hub, part of our $15 billion infrastructure investment in India. When finished, this Hubble House gigawatt scale compute and a new international subsea cable gateway, bringing jobs and cutting a J.I. to people and businesses across India. Sitting on that train, I never imagined Waisak becoming a global AI hub. Just as I couldn't have imagined that one day, I'd be spending time with teams figuring out how to put data centers into space. Or taking my parents for a fully autonomous car ride in San Francisco. Seeing a Weimo ride through my 83-year-old dad's eyes, I saw the progress in a whole new light. Of course, he said he'd be more impressed if it worked on India's busy roads, still working on that one day. The progress shows what's possible when humanity dreams big, and no technology has me dreaming bigger than AI. It is the biggest platform shift of our lifetimes. We are on the cusp of hyper progress and new discoveries that can help emerging economies leapfrog legacy gaps. But that outcome is neither guaranteed nor automatic. To build AI that is truly helpful for everyone, we must pursue it boldly, approach it responsibly, and work through this defining moment together. Why bold? Because AI can improve billions of lives and solve some of the hardest problems in science. For 50 years, predicting protein structures was a grand challenge and a blind spot that starred drug discovery. Demis has asked us and his team at Google DeepMine, asked an audacious question, how could we use AI to solve this? That question led to alpha-fold. This breakthrough didn't just win a Nobel Prize, it compressed decades of research into a database that is now open to the world. Today, over 3 million researchers in more than 190 countries are using it to develop malaria vaccines, fight antibiotic resistance, and much more. Applause And we are asking similarly bold questions across the scientific stack from cataloging DNA disease markers to building AI agents that act as true partners in the scientific method. We must be equally bold in tackling problems in regions that have lacked access to technology. Take El Salvador, where Google has partnered with the government to bring affordable AI-powered diagnosis and treatment to thousands who could never afford to see a doctor. Or in India, where a work together is helping farmers predict their livelihoods in the face of monsoons, last summer for the first time, the Indian government sent AI-powered forecasts to millions of farmers possible in part because of our neural GCA model. Applause I see language inclusion as another exciting ambition. In Ghana, we are collaborating with universities and NGOs to expand research and open source tools across more than 20 African languages. We need this bold thinking in more places to tackle more problems across health, education, economic opportunity, and more. Technology brings incredible benefits, but we must ensure everyone has access to them. We cannot allow the digital divide to become an AI divide. That means investing in compute infrastructure and connectivity. I mentioned our WIZAC investment and we have others in Thailand, Malaysia, and more. We are also building a vast network of sub-C fiber optic cables, including four new systems between the US and India, as part of our America India Connect Initiative announced yesterday. Responsibility also means navigating profound economic shifts. AI will undeniably reshape the workforce, automating some roles, evolving others, and creating entirely new careers. 20 years ago, the concept of a professional YouTube created didn't exist. Today, there are millions around the world. Training is crucial. We have trained 100 million people in digital skills, and our new Google AI professional certificate will help people master AI in their jobs available globally. Finally, trust is the bedrock of an option. We have created tools like Sintai D used by journalists and citizen fact checkers globally to help verify the authenticity of the content you read and see. But no matter how bold we are or how responsible, we won't realize AI's full benefits unless we work together. Governments have a vital role that includes us regulators setting important rules of the road and addressing key risks. And importantly, also as innovators, bringing AI to public services that improve lives and accelerating adoption of these technologies for people and businesses. There are glimmers of this from around the globe, from the Ugandan government using AI and satellite imagery to locate priority areas for electrification, to getting portals fixed for residents more efficiently in Memphis, Tennessee by using AI scans of road surfaces from buses. Tech companies must also step up building products that boost knowledge, creativity, and productivity to help people achieve their dreams. And we also need companies of all sizes thinking about this. Harnessing AI to innovate and transform their businesses and sectors and to scale up and empower workers. We have the opportunity to improve lives at a once in a generation scale. I know we have the capability to do this and looking at the leaders here today, I believe we also have the will. Now we must do the work together. Thank you. Thank you, Mr. Sunderpichai, for that woman insightful address. Excellencies, ladies and gentlemen, it's a-
