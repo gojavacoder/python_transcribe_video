@@ -148,6 +148,12 @@ The temporary `extracted_audio.wav` file is deleted after processing.
 
 ```
 python_video_transcript/
+├── bin/
+│   ├── setup.sh                    # One-command setup (Linux / macOS)
+│   ├── setup.ps1                   # One-command setup (Windows PowerShell)
+│   └── server.sh                   # Web UI server control (start/stop/restart/status)
+├── doc/
+│   └── README.md                   # This file
 ├── input/                          # Drop video files here
 │   └── videoplayback.mp4
 ├── output/                         # Generated outputs appear here
@@ -155,25 +161,69 @@ python_video_transcript/
 │   ├── videoplayback_transcript.txt
 │   ├── videoplayback_comments.json
 │   └── videoplayback_comments.txt
-├── src/                            # Flask web UI (optional)
-│   ├── app.py
-│   ├── comment_engine.py
+├── src/                            # Flask web UI
+│   ├── app.py                      # Flask server + full pipeline
+│   ├── comment_engine.py           # Template-based comment generator
+│   ├── static/
+│   │   ├── app.js
+│   │   └── style.css
 │   └── templates/
-├── transcribe_and_comment.py       # ← Main script (fully local)
-├── requirements.txt
-└── README.md
+│       └── index.html
+├── transcribe_and_comment.py       # ← Main CLI script (fully local)
+└── requirements.txt
 ```
 
 ---
 
-## Prerequisites
+## Quick Setup (Recommended)
+
+The project includes automated setup scripts that install **all** dependencies, create a virtual environment, and pull the required LLM model — in one command.
+
+### Linux / macOS
+
+```bash
+git clone <repo-url> && cd python_transcribe_video
+chmod +x bin/setup.sh
+./bin/setup.sh
+```
+
+### Windows (PowerShell)
+
+```powershell
+git clone <repo-url>; cd python_transcribe_video
+powershell -ExecutionPolicy Bypass -File bin\setup.ps1
+```
+
+> **What the setup scripts do:**
+> 1. ✅ Verify Python 3.9+ is installed (with guidance if missing)
+> 2. ✅ Check / install **FFmpeg** (via apt, brew, winget, choco, or scoop)
+> 3. ✅ Check / install **Ollama** and start the service
+> 4. ✅ Pull the **llama3.2:3b** model
+> 5. ✅ Create a `.venv` virtual environment and install all Python packages
+> 6. ✅ Create `input/` and `output/` directories
+
+To skip optional steps on Windows, use flags:
+
+```powershell
+# Skip Ollama install (if you only need transcription)
+powershell -ExecutionPolicy Bypass -File bin\setup.ps1 -SkipOllama
+
+# Skip FFmpeg install
+powershell -ExecutionPolicy Bypass -File bin\setup.ps1 -SkipFFmpeg
+```
+
+---
+
+## Manual Prerequisites
+
+If you prefer to set things up yourself:
 
 ### System Dependencies
 
 | Tool     | Purpose               | Install                                    |
 |----------|-----------------------|--------------------------------------------|
-| **FFmpeg** | Audio extraction      | `sudo apt install ffmpeg`                 |
-| **Ollama** | Local LLM runtime     | `curl -fsSL https://ollama.com/install.sh \| sh` |
+| **FFmpeg** | Audio extraction      | **Linux:** `sudo apt install ffmpeg`<br>**macOS:** `brew install ffmpeg`<br>**Windows:** `winget install Gyan.FFmpeg` |
+| **Ollama** | Local LLM runtime     | **Linux/macOS:** `curl -fsSL https://ollama.com/install.sh \| sh`<br>**Windows:** [ollama.com/download](https://ollama.com/download/windows) |
 
 ### Pull the LLM Model
 
@@ -181,15 +231,15 @@ python_video_transcript/
 ollama pull llama3.2:3b
 ```
 
-### Python Dependencies
+### Python Virtual Environment & Dependencies
 
 ```bash
-pip install openai-whisper ollama
-```
+# Create & activate venv
+python3 -m venv .venv
+source .venv/bin/activate        # Linux / macOS
+# .venv\Scripts\activate         # Windows
 
-Or from the requirements file:
-
-```bash
+# Install packages
 pip install -r requirements.txt
 ```
 
@@ -205,11 +255,38 @@ Drop any video file into the `input/` folder:
 input/my_video.mp4
 ```
 
-### 2. Run the Script
+### 2a. Run via CLI
 
 ```bash
+# Activate the virtual environment first
+source .venv/bin/activate        # Linux / macOS
+# .venv\Scripts\activate         # Windows
+
+# Run the pipeline
 python transcribe_and_comment.py
 ```
+
+### 2b. Run via Web UI
+
+The project includes a Flask-based web interface for a more interactive experience.
+
+**Linux / macOS:**
+
+```bash
+./bin/server.sh start            # Start the server
+./bin/server.sh status           # Check if it's running
+./bin/server.sh stop             # Stop the server
+./bin/server.sh restart          # Restart the server
+```
+
+**Windows:**
+
+```powershell
+.venv\Scripts\activate
+python -m src.app
+```
+
+Then open **http://localhost:5500** in your browser.
 
 ### 3. Check the Results
 
